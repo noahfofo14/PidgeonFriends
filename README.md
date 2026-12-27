@@ -13,8 +13,8 @@ Misurato su 69 ritagli di 36 piccioni, presi da tre video. Con 7 amici salvati, 
 
 | | |
 |---|---|
-| il primo nome proposto è giusto | 76% |
-| quello giusto è fra i primi tre | 93% |
+| il primo nome proposto è giusto | circa 3 volte su 4 |
+| quello giusto è fra i primi tre | circa 9 volte su 10 |
 | dice "È lui!" e sbaglia | 0 casi su 52 |
 
 Le foto di confronto vengono dallo stesso video, quindi con la stessa luce: in strada può andare peggio. I piccioni grigi quasi uguali sono i più difficili.
